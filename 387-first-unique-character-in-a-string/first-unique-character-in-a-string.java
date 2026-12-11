@@ -5,7 +5,6 @@ class Solution {
         char a=s.charAt(i);
         map.put(a,map.getOrDefault(a,0)+1);
     }
-    boolean t=false;
     char b=' ';
     for(int i =0;i<s.length();i++){
         char a=s.charAt(i);
